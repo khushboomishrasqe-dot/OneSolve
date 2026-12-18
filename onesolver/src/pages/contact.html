@@ -1,0 +1,49 @@
+<section class="phero">
+  <div class="container phero__in">
+    <ol class="breadcrumb"><li><a href="index.html">Home</a></li><li>Contact Us</li></ol>
+    <h1 class="phero__title reveal">Big ideas start with <span class="grad">a simple hello.</span></h1>
+    <p class="phero__lead reveal" style="--d:100ms">Whether you're ready to start a project or still exploring possibilities, we'd love to hear what you're imagining. Let's build something together.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="contact__grid">
+      <div class="card contact__card reveal">
+        <p class="kicker">Tell us what keeps you thinking.</p>
+        <h2 style="font-size:clamp(1.7rem,3.2vw,2.4rem);margin:14px 0 22px;letter-spacing:-.035em">What are you imagining?</h2>
+        <form class="form" id="contactForm" novalidate data-success-title="Your idea has reached us!" data-success-text="We'll review your requirements and get back to you soon.">
+          <div class="field"><label for="cName">Your Name</label><input class="input" id="cName" name="name" type="text" autocomplete="name" placeholder="Your full name" required><span class="err" id="errCName"></span></div>
+          <div class="field"><label for="cEmail">Email Address</label><input class="input" id="cEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="err" id="errCEmail"></span></div>
+          <div class="field"><label for="cPhone">WhatsApp / Phone <span class="opt">(optional)</span></label><input class="input" id="cPhone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210"></div>
+          <div class="field"><label for="cService">Service</label><select class="input" id="cService" name="service"><option value="">Not sure yet</option>{{service_options}}</select></div>
+          <div class="field field--full"><label for="cMessage">Message</label><textarea class="input" id="cMessage" name="message" placeholder="Tell us about your business, your challenges and what you'd love to create." required></textarea><span class="err" id="errCMessage"></span></div>
+          <div class="form__row">
+            <button class="btn btn--primary btn--lg" type="submit">Let's Make It Happen <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
+            <p class="form__note">We reply to every message.</p>
+          </div>
+        </form>
+      </div>
+      <div style="display:grid;gap:20px">
+        <aside class="card side-card reveal">
+          <h3>Reach us</h3>
+          <ul class="contact__list">
+            <li><span class="ico-box"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span><div><b>Hyderabad, Telangana, India</b><span>Based in Hyderabad. Working with clients everywhere.</span></div></li>
+            <li><span class="ico-box"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></span><div><b>Business Email</b><span>{{EMAIL}}</span></div></li>
+            <li><span class="ico-box"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg></span><div><b>WhatsApp</b><span>{{WHATSAPP}}</span></div></li>
+          </ul>
+        </aside>
+        <aside class="card side-card side-card--grad reveal">
+          <h3>Want to see your website first?</h3>
+          <p style="font-size:.92rem;color:var(--ink-2);margin-bottom:16px">Qualified businesses receive a free personalized homepage concept before committing to development.</p>
+          <a class="btn btn--primary btn--sm" href="free-website-demo.html">Get a Free Demo <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </aside>
+        <aside class="card side-card reveal">
+          <h3>Areas we serve in Hyderabad</h3>
+          <p style="font-size:.9rem;color:var(--ink-2)">We work with businesses across Hyderabad, and remotely with clients across India and internationally.</p>
+          <div class="areas"><span>Gachibowli</span><span>Kondapur</span><span>Madhapur</span><span>HITEC City</span><span>Financial District</span><span>Gowlidoddy</span></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>

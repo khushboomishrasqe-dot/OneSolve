@@ -1,0 +1,7 @@
+[
+  {"name": "FirstTime", "desc": "Interactive Digital Experiences", "img": "work-interactive", "tag": "Interactive web", "wide": true},
+  {"name": "Lelo", "desc": "Smart Parking Application", "img": "work-parking", "tag": "Mobile app", "wide": true},
+  {"name": "Destiny Interactive", "desc": "Gaming Company Website", "img": "work-gaming", "tag": "Gaming"},
+  {"name": "Cup2Eat", "desc": "Food & Lifestyle Website", "img": "work-food", "tag": "Lifestyle"},
+  {"name": "ActionLab", "desc": "Digital Product Development", "img": "work-product", "tag": "Product development"}
+]

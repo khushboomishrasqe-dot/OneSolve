@@ -1,0 +1,85 @@
+<section class="phero phero--center">
+  <div class="container phero__in">
+    <ol class="breadcrumb" style="justify-content:center"><li><a href="index.html">Home</a></li><li>Free Website Demo</li></ol>
+    <h1 class="phero__title reveal">Don't just imagine your website. <span class="grad">See it.</span></h1>
+    <p class="phero__lead reveal" style="--d:100ms">Get a personalized homepage design concept for your business before committing to a development project. Your first look is on us.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom:36px">
+      <p class="kicker">How does it work?</p>
+      <h2>Four steps. <span class="grad">No upfront payment.</span></h2>
+    </div>
+    <div class="why-grid quad" data-stagger>
+      <article class="card tilt reveal why-card"><span class="why-card__num">01 —</span><h3>Tell us about your business</h3><p>Share your business details and requirements.</p></article>
+      <article class="card tilt reveal why-card"><span class="why-card__num">02 —</span><h3>We review your request</h3><p>We check whether your project qualifies for a free demo.</p></article>
+      <article class="card tilt reveal why-card"><span class="why-card__num">03 —</span><h3>We create your concept</h3><p>Explore a homepage design tailored to your business.</p></article>
+      <article class="card tilt reveal why-card"><span class="why-card__num">04 —</span><h3>You decide</h3><p>Love the direction? Let's discuss development, pricing and launch.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" id="request">
+  <div class="container">
+    <div class="contact__grid">
+      <div class="card contact__card reveal">
+        <p class="kicker">Free demo request</p>
+        <h2 style="font-size:clamp(1.7rem,3.2vw,2.4rem);margin:14px 0 8px;letter-spacing:-.035em">Request your free demo</h2>
+        <p style="color:var(--ink-2);margin-bottom:26px">Tell us about your business. The more you share, the more tailored your concept will be.</p>
+        <form class="form" id="demoForm" novalidate data-success-title="Your demo request has reached us!" data-success-text="We'll review your details, check that your project qualifies and get back to you soon.">
+          <div class="field"><label for="dName">Full Name</label><input class="input" id="dName" name="name" type="text" autocomplete="name" placeholder="Your full name" required><span class="err" id="errDName"></span></div>
+          <div class="field"><label for="dBusiness">Business Name</label><input class="input" id="dBusiness" name="business" type="text" autocomplete="organization" placeholder="Your company or brand" required><span class="err" id="errDBusiness"></span></div>
+          <div class="field"><label for="dEmail">Email Address</label><input class="input" id="dEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="err" id="errDEmail"></span></div>
+          <div class="field"><label for="dWhatsapp">WhatsApp Number</label><input class="input" id="dWhatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="+91 98765 43210" required><span class="err" id="errDWhatsapp"></span></div>
+          <div class="field"><label for="dCategory">Business Category</label><select class="input" id="dCategory" name="category" required><option value="">Select a category</option>{{industry_options}}<option value="Other">Other</option></select><span class="err" id="errDCategory"></span></div>
+          <div class="field"><label for="dWebsite">Current Website <span class="opt">(optional)</span></label><input class="input" id="dWebsite" name="website" type="url" inputmode="url" placeholder="https://yourwebsite.com"></div>
+          <fieldset class="field field--full" style="border:0;min-width:0">
+            <legend style="font-size:.84rem;font-weight:600;color:var(--ink-2);margin-bottom:8px">Required Services <span class="opt">(select one or more)</span></legend>
+            <div class="checks">{{service_checks}}</div>
+            <span class="err" id="errDServices"></span>
+          </fieldset>
+          <div class="field"><label for="dBudget">Estimated Budget <span class="opt">(optional)</span></label><select class="input" id="dBudget" name="budget"><option value="">Prefer to discuss</option><option>Under ₹25,000</option><option>₹25,000 – ₹50,000</option><option>₹50,000 – ₹1,00,000</option><option>₹1,00,000 – ₹3,00,000</option><option>₹3,00,000+</option></select></div>
+          <div class="field"><label for="dRefs">Reference Websites <span class="opt">(optional)</span></label><input class="input" id="dRefs" name="references" type="text" placeholder="Sites whose look you like"></div>
+          <div class="field field--full"><label for="dIdea">Tell Us About Your Idea</label><textarea class="input" id="dIdea" name="idea" placeholder="What does your business do, who are your customers, and what should your website help you achieve?" required></textarea><span class="err" id="errDIdea"></span></div>
+          <div class="form__row">
+            <button class="btn btn--primary btn--lg" type="submit">Request My Free Demo <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
+            <p class="form__note">No upfront payment. No obligation to proceed.</p>
+          </div>
+        </form>
+      </div>
+      <div style="display:grid;gap:20px">
+        <aside class="card side-card side-card--grad reveal">
+          <h3>What the demo includes</h3>
+          <ul>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><b>Personalized homepage concept</b> designed around your brand</span></li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><b>No upfront payment</b> for the demo</span></li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><b>No obligation</b> to proceed</span></li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><b>Transparent pricing</b> for development before you commit</span></li>
+          </ul>
+        </aside>
+        <aside class="card side-card reveal">
+          <h3>Good to know</h3>
+          <p style="font-size:.92rem;color:var(--ink-2)">The free demo includes a personalized homepage concept for eligible businesses. Full development, hosting, domain registration and additional pages are quoted separately.</p>
+          <p style="font-size:.92rem;color:var(--ink-2);margin-top:12px">Read the <a href="demo-policy.html" style="color:var(--cyan)">Demo Policy</a> for full details.</p>
+        </aside>
+        <aside class="card side-card reveal">
+          <h3>Prefer to talk first?</h3>
+          <p style="font-size:.92rem;color:var(--ink-2);margin-bottom:16px">If you have questions before requesting a demo, send us a message and we'll help you decide.</p>
+          <a class="btn btn--ghost btn--sm" href="contact.html">Contact Us <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom:36px">
+      <p class="kicker">Demo FAQs</p>
+      <h2>About the <span class="grad">free demo.</span></h2>
+    </div>
+    {{demo_faq}}
+  </div>
+</section>

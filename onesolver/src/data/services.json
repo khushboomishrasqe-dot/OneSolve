@@ -1,0 +1,290 @@
+[
+  {
+    "num": "01",
+    "slug": "website-development",
+    "name": "Website Development",
+    "icon": "i-code",
+    "desc": "Fast, responsive and SEO-friendly websites designed to turn visitors into customers.",
+    "meta_title": "Website Development Company in Hyderabad | OneSolver",
+    "meta_desc": "Custom, fast and SEO-friendly website development in Hyderabad. Business, corporate, startup and portfolio websites built to turn visitors into customers.",
+    "h1": "Custom Website Development Company in Hyderabad",
+    "kicker": "Website Development",
+    "lead": "Your website is often the first interaction customers have with your business. Make it count.",
+    "intro": "At OneSolver, we design and develop custom websites that reflect your brand, communicate your value and encourage visitors to take action.",
+    "why": [
+      "A website is more than an online brochure. It is where people decide whether to trust you, whether to contact you and whether to buy from you. A slow, confusing or generic site quietly costs you enquiries every day.",
+      "We build websites from the ground up around your audience and your offer. Pages are structured for clarity, written to answer real questions, engineered for speed and built so search engines can understand them — on phones, tablets and desktops.",
+      "Whether you need a focused business website or a custom web application, you get a clear scope, a transparent quote and a site that is straightforward to keep up to date."
+    ],
+    "offers": ["Business websites", "Corporate websites", "Startup websites", "Portfolio websites", "Landing pages", "Booking and appointment websites", "Responsive web development", "Custom web applications", "CMS integration", "SEO-friendly development"],
+    "steps": [
+      ["Discover", "We learn about your business, your customers and the actions you want visitors to take."],
+      ["Structure", "We plan the pages, navigation and content so the site is easy to use and easy to find."],
+      ["Design", "You review a homepage concept before committing to the full build."],
+      ["Build, test and launch", "We develop, test on real devices, optimise for search and take the site live."]
+    ],
+    "faqs": [
+      ["How long does it take to build a website?", "Timelines depend on the number of pages, the design and the functionality involved. A small business website is usually completed within a few weeks once the content is ready; larger custom projects take longer. We share an estimated timeline with your quote before development starts."],
+      ["Will I be able to update the website myself?", "Yes, when your project includes CMS integration. We set up the content structure and show you how to add or edit pages, text and images."],
+      ["Will my website be mobile-friendly and SEO-ready?", "Yes. Every site is responsive across desktop, tablet and mobile, and built with an SEO-friendly structure: clear headings, descriptive page titles, fast-loading pages and crawlable content."]
+    ],
+    "cta": "Get My Free Website Demo",
+    "cta_href": "free-website-demo.html?service=website-development"
+  },
+  {
+    "num": "02",
+    "slug": "3d-website-development",
+    "name": "Interactive & 3D Websites",
+    "icon": "i-cube",
+    "desc": "Immersive digital experiences with cinematic animations, interactive storytelling and creative design.",
+    "meta_title": "Interactive 3D Website Development | OneSolver",
+    "meta_desc": "Interactive 3D and animated website development with WebGL, Three.js and scroll-based storytelling. Create a website people remember with OneSolver.",
+    "h1": "Create a Website People Remember.",
+    "kicker": "Interactive & 3D Websites",
+    "lead": "Give your audience something worth exploring.",
+    "intro": "We create interactive websites that combine 3D elements, smooth animations, creative storytelling and modern web technologies to deliver memorable brand experiences.",
+    "why": [
+      "Most websites look alike. Interactive and 3D websites do not. When a visitor can rotate a product, scroll through a story or explore a scene, your brand stops being a page and becomes an experience.",
+      "We design these experiences so they support your message instead of hiding it. The text stays readable and indexable, the motion responds to the visitor, and performance is tuned so the site still loads quickly on everyday devices.",
+      "From a single cinematic landing page to a fully interactive WebGL experience, we choose the level of 3D that fits your goal and your budget — and we will tell you honestly when a simpler site would serve you better."
+    ],
+    "offers": ["Interactive 3D websites", "Scroll-based animations", "Cinematic landing pages", "Interactive product showcases", "WebGL experiences", "Three.js development", "Animated brand websites", "Creative portfolio websites"],
+    "steps": [
+      ["Concept", "We define the story, the interaction and what the visitor should remember."],
+      ["Art direction", "We prototype the 3D look, the motion and the page layout together, so nothing is decided in isolation."],
+      ["Build", "We develop with Three.js and modern web standards, with lighter fallbacks for older devices."],
+      ["Optimise and launch", "We compress assets, test across devices and keep the written content crawlable."]
+    ],
+    "faqs": [
+      ["Will a 3D website slow down my site?", "It can if it is built carelessly. We lazy-load 3D assets, optimise models and textures, and provide a lighter fallback, so the page stays usable while the experience loads."],
+      ["Can Google read the text on an animated website?", "Yes, when the content is real HTML rather than drawn inside a canvas. We keep key text, headings and links outside the 3D layer so search engines and screen readers can access them."],
+      ["Does my business actually need a 3D website?", "Not every business does. It makes sense when the product is visual, the story is complex or the brand needs to feel premium and modern. We recommend it only when it earns its place."]
+    ],
+    "cta": "Create My Interactive Website",
+    "cta_href": "contact.html?service=3d-website-development"
+  },
+  {
+    "num": "03",
+    "slug": "ecommerce-development",
+    "name": "E-commerce Development",
+    "icon": "i-cart",
+    "desc": "Online stores built for seamless shopping, secure transactions and business growth.",
+    "meta_title": "E-commerce Website Development | OneSolver",
+    "meta_desc": "E-commerce website development with Shopify, WooCommerce and custom builds. Secure payments, smooth checkout and online stores designed to grow.",
+    "h1": "Turn Your Products Into an Online Business.",
+    "kicker": "E-commerce Development",
+    "lead": "Build an online store that makes discovering, exploring and purchasing products simple.",
+    "intro": "We develop e-commerce experiences designed around customer convenience, business operations and growth.",
+    "why": [
+      "Selling online is not only about listing products. Shoppers need to find what they want quickly, trust the checkout and receive clear updates after they pay.",
+      "We build stores around that journey: clean catalogues, fast search and filtering, a checkout that works on a phone, and payment options your customers already use.",
+      "Behind the scenes, you get order management, inventory and reporting that are straightforward to run — so you can spend your time on products and customers."
+    ],
+    "offers": ["Custom e-commerce websites", "Shopify development", "WooCommerce development", "Product catalogue management", "Shopping carts and checkout", "Payment gateway integration", "Order management", "Mobile-friendly shopping experiences"],
+    "steps": [
+      ["Catalogue planning", "We organise your products, categories, variants and pricing."],
+      ["Store design", "Product, cart and checkout pages designed to reduce friction."],
+      ["Integration", "Payments, shipping, tax, email and the tools you already use."],
+      ["Test and launch", "We place and refund real test orders end to end before the store opens."]
+    ],
+    "faqs": [
+      ["Which platform do you build on?", "We work with Shopify and WooCommerce, and we build custom e-commerce websites when your requirements go beyond what a standard platform offers."],
+      ["Can you integrate the payment gateways my customers use?", "Yes. We integrate the payment gateways your customers already use and test the complete payment flow before launch."],
+      ["Can I manage products and orders myself?", "Yes. You will be able to add products, update stock, process orders and view reports from the store's admin panel."]
+    ],
+    "cta": "Build My Online Store",
+    "cta_href": "free-website-demo.html?service=ecommerce-development"
+  },
+  {
+    "num": "04",
+    "slug": "website-redesign",
+    "name": "Website Redesign",
+    "icon": "i-refresh",
+    "desc": "Transform outdated websites into modern, engaging and conversion-focused experiences.",
+    "meta_title": "Website Redesign Services in Hyderabad | OneSolver",
+    "meta_desc": "Website redesign services in Hyderabad. Modern design, better navigation, faster performance and careful migration that protects your search rankings.",
+    "h1": "Your Business Has Evolved. Has Your Website?",
+    "kicker": "Website Redesign",
+    "lead": "An outdated website can affect customer confidence, usability and business opportunities.",
+    "intro": "We help businesses transform their existing websites with modern design, improved navigation, faster performance and clearer messaging.",
+    "why": [
+      "Your website was built for an earlier version of your business. The offers have changed, the audience has grown and the design no longer reflects the quality of what you do.",
+      "A redesign is not only cosmetic. We look at how visitors move through the site, where they drop off and what they cannot find — then rebuild the structure, the content and the design around that.",
+      "We keep what already works. Your existing URLs, search visibility and content are migrated carefully, so you do not lose ground you have already earned."
+    ],
+    "offers": ["Website design modernization", "User experience improvements", "Mobile responsiveness fixes", "Website performance optimization", "SEO improvements", "Conversion optimization", "Website migration", "Content restructuring"],
+    "steps": [
+      ["Audit", "We review the current site: design, usability, speed, content and search performance."],
+      ["Plan", "We agree what to keep, what to rewrite and what to remove."],
+      ["Redesign", "A new homepage concept first, then the remaining pages."],
+      ["Migrate and launch", "Careful redirects, testing and a launch checklist."]
+    ],
+    "faqs": [
+      ["Will a redesign hurt my Google rankings?", "It can if it is done badly. We map old URLs to new ones with redirects, keep valuable content and preserve page titles and headings, so your existing visibility is protected."],
+      ["Can you redesign the site without changing the content?", "Yes. We can keep the existing content and focus on design, structure and performance — or help you rewrite the messaging as part of the project."],
+      ["Can you fix only the mobile version?", "Yes. Many redesign projects start with mobile responsiveness and speed, then extend to the rest of the site."]
+    ],
+    "cta": "Reimagine My Website",
+    "cta_href": "free-website-demo.html?service=website-redesign"
+  },
+  {
+    "num": "05",
+    "slug": "app-development",
+    "name": "Software & App Development",
+    "icon": "i-mobile",
+    "desc": "Custom software and mobile applications built around real business requirements.",
+    "meta_title": "Mobile App Development in Hyderabad | OneSolver",
+    "meta_desc": "Android, iOS and cross-platform mobile app development in Hyderabad, plus custom business software, MVPs, admin dashboards and SaaS products.",
+    "h1": "From an Idea to an App People Love Using.",
+    "kicker": "Software & Mobile App Development",
+    "lead": "We build custom digital products that help businesses manage operations, connect with customers and bring new ideas to market.",
+    "intro": "Off-the-shelf tools fit the average business, not yours. When your process is the advantage, custom software turns it into a product your team and your customers can actually use.",
+    "why": [
+      "We build applications around real requirements: the people who will use them, the devices they use and the systems they already depend on.",
+      "For startups, that often means starting with an MVP — the smallest version that proves the idea — and growing it step by step from real feedback.",
+      "You see working releases throughout development, so what gets launched is what you approved."
+    ],
+    "offers": ["Android application development", "iOS application development", "Cross-platform applications", "Custom business software", "MVP development for startups", "Admin dashboards", "API integration", "SaaS product development"],
+    "steps": [
+      ["Requirements", "We document what the product must do, for whom, and what is out of scope."],
+      ["Prototype", "Clickable screens so you can see the flow before we write the code."],
+      ["Build in milestones", "Working releases you can test throughout development."],
+      ["Test and release", "Functional, device and performance testing before launch."]
+    ],
+    "faqs": [
+      ["Do you build for Android, iOS or both?", "We build Android, iOS and cross-platform applications. The right choice depends on your audience, timeline and budget."],
+      ["Can you build an MVP for my startup?", "Yes. We help you decide the smallest set of features worth launching, build it, and plan the next releases from real user feedback."],
+      ["Can the app connect to my existing systems?", "Yes. We integrate with APIs, payment providers, CRMs, ERPs and internal databases."]
+    ],
+    "cta": "Discuss My App Idea",
+    "cta_href": "contact.html?service=app-development"
+  },
+  {
+    "num": "06",
+    "slug": "ui-ux-design",
+    "name": "UI/UX Design",
+    "icon": "i-pen",
+    "desc": "Beautiful, intuitive interfaces that make every interaction feel effortless.",
+    "meta_title": "UI UX Design Company in Hyderabad | OneSolver",
+    "meta_desc": "UI UX design company in Hyderabad. User research, wireframes, interactive prototypes and design systems for websites, mobile apps and dashboards.",
+    "h1": "Designed for Humans.",
+    "kicker": "UI/UX Design",
+    "lead": "Great design makes complicated things feel simple.",
+    "intro": "We create user interfaces and digital experiences that balance aesthetics, usability and business objectives.",
+    "why": [
+      "Design is how your product explains itself. When the interface is clear, people finish what they came to do — and come back.",
+      "We design around real users and real tasks. Research, wireframes and prototypes come before polish, so decisions are made on evidence rather than taste alone.",
+      "You receive more than screens: a design system, interaction notes and prototypes your developers can build from without guesswork."
+    ],
+    "offers": ["Website UI design", "Mobile app UI design", "User experience research", "Wireframing", "Interactive prototypes", "Design systems", "Dashboard design", "Usability testing"],
+    "steps": [
+      ["Research", "We understand your users, their goals and where they struggle today."],
+      ["Structure", "User flows and wireframes that define the experience."],
+      ["Interface", "Visual design, components and an interactive prototype."],
+      ["Validate and hand over", "Usability testing with real users, then a design system for development."]
+    ],
+    "faqs": [
+      ["Do you design websites, apps or both?", "Both — websites, mobile apps, dashboards and SaaS products."],
+      ["Will I get a clickable prototype?", "Yes. Interactive prototypes let you experience the flow before development starts."],
+      ["Can you work with our developers?", "Yes. We hand over a design system with components, states and specifications, and we stay available during development."]
+    ],
+    "cta": "Design My Product",
+    "cta_href": "contact.html?service=ui-ux-design"
+  },
+  {
+    "num": "07",
+    "slug": "ai-business-automation",
+    "name": "AI & Automation",
+    "icon": "i-cpu",
+    "desc": "Intelligent workflows that reduce repetitive tasks and improve productivity.",
+    "meta_title": "AI & Business Automation Services | OneSolver",
+    "meta_desc": "AI and business automation services that remove repetitive work — chatbots, customer support, lead and email automation, workflows and tool integration.",
+    "h1": "Spend Less Time Repeating. More Time Growing.",
+    "kicker": "AI & Business Automation",
+    "lead": "Repetitive tasks consume valuable time and resources. We help businesses identify opportunities to automate everyday processes using AI and workflow automation.",
+    "intro": "Every business has work that follows the same steps every day: copying data between tools, answering the same questions, sending the same emails and preparing the same reports.",
+    "why": [
+      "We look at your workflows, find the steps that repeat, and automate them with AI and workflow tools — so your team can focus on customers and decisions.",
+      "Automation only helps when it is reliable. We test each workflow, keep a person in the loop where judgement matters, and document what the system does.",
+      "We recommend AI only where it genuinely improves the result; often a simple, dependable automation is the better answer."
+    ],
+    "offers": ["AI-powered chatbots", "Customer support automation", "Lead management automation", "Email automation", "Business workflow automation", "Automated reporting", "Data processing", "Third-party tool integration"],
+    "steps": [
+      ["Map", "We document how the work happens today and where time is lost."],
+      ["Prioritise", "We identify the automations with the clearest return."],
+      ["Build", "We connect your tools and build the workflows, with AI where it adds value."],
+      ["Test and hand over", "We test edge cases, monitor results and train your team."]
+    ],
+    "faqs": [
+      ["Do I need AI for this, or is simple automation enough?", "Often simple automation is enough. We recommend AI only where it genuinely improves the result, such as understanding messages, documents or images."],
+      ["Will automation replace my team?", "The goal is to remove repetitive work, not people. Your team spends less time on manual steps and more on work that needs judgement."],
+      ["Can you connect the tools we already use?", "Yes. We integrate with common CRMs, spreadsheets, email platforms, chat tools and internal systems through their APIs."]
+    ],
+    "cta": "Automate My Business",
+    "cta_href": "contact.html?service=ai-business-automation"
+  },
+  {
+    "num": "08",
+    "slug": "software-game-testing",
+    "name": "Software & Game Testing",
+    "icon": "i-shield",
+    "desc": "Comprehensive quality assurance to help deliver reliable and enjoyable digital products.",
+    "meta_title": "Software & Game Testing Services | OneSolver",
+    "meta_desc": "Software and game testing services in India. Manual and automation testing, functional, compatibility, localisation, performance and gameplay QA.",
+    "h1": "Find the Bugs Before Your Customers Do.",
+    "kicker": "Software & Game Testing",
+    "lead": "Every interaction matters. A broken button, unexpected crash or confusing user experience can affect how customers perceive your product.",
+    "intro": "OneSolver provides software testing and game quality assurance services to help businesses release more reliable digital products.",
+    "why": [
+      "Bugs are expensive when customers find them. A failed payment, a crash on an older phone or a broken level can cost you a sale, a review or a player.",
+      "Quality assurance is part of how we think. Our testing covers functionality, usability, compatibility and performance — with clear, reproducible bug reports your developers can act on.",
+      "For games, we test the experience the way players will: gameplay, progression, balance, localisation and performance across devices."
+    ],
+    "offers": ["Manual testing", "Automation testing", "Functional testing", "Regression testing", "Mobile application testing", "Website testing", "Game testing", "Gameplay and progression testing", "Localization testing", "Cross-device compatibility testing", "API testing", "UI/UX testing", "Performance testing", "Detailed bug reporting"],
+    "steps": [
+      ["Understand", "We review the product, the requirements and the risks."],
+      ["Plan", "A test strategy covering the devices, browsers and scenarios that matter."],
+      ["Test", "Manual and automated testing, with regular reports as the build progresses."],
+      ["Verify", "We re-test fixes and confirm the release is ready."]
+    ],
+    "faqs": [
+      ["Can you test our product without having built it?", "Yes. Testing is available as a standalone service, whether we built the product or not."],
+      ["Do you provide automation testing?", "Yes. We automate the repetitive checks that run on every build, and keep manual testing for exploratory and usability work."],
+      ["What do your bug reports include?", "Steps to reproduce, expected and actual results, screenshots or video, device and environment details, and severity — so your developers can fix issues quickly."]
+    ],
+    "cta": "Test My Product",
+    "cta_href": "contact.html?service=software-game-testing"
+  },
+  {
+    "num": "09",
+    "slug": "seo-website-maintenance",
+    "name": "SEO & Maintenance",
+    "icon": "i-search",
+    "desc": "Improve search visibility, website performance and long-term reliability.",
+    "meta_title": "SEO & Website Maintenance Services | OneSolver",
+    "meta_desc": "SEO and website maintenance services: technical SEO, local SEO, keyword research, speed optimisation, updates, backups and ongoing support.",
+    "h1": "Be Found. Stay Relevant. Keep Growing.",
+    "kicker": "SEO & Website Maintenance",
+    "lead": "A website needs continuous attention to remain visible, functional and competitive.",
+    "intro": "We help businesses improve their online presence through search engine optimization, regular maintenance and performance improvements.",
+    "why": [
+      "A website is never finished. Search engines change, competitors publish new pages, browsers evolve and content goes out of date.",
+      "We keep your site visible and healthy: technical SEO that helps search engines crawl and understand your pages, content improvements that match what people search for, and regular maintenance that prevents problems.",
+      "You get clear reporting on what was done and what changed — no jargon and no promises of overnight rankings."
+    ],
+    "offers": ["On-page SEO", "Technical SEO", "Local SEO", "Keyword research", "Website audits", "Content optimization", "Website speed optimization", "Broken link fixes", "Website updates", "Backup and maintenance", "Analytics integration"],
+    "steps": [
+      ["Audit", "Technical health, content, speed and current search visibility."],
+      ["Fix", "On-page and technical issues that hold the site back."],
+      ["Improve", "Content and local SEO work based on real search behaviour."],
+      ["Maintain", "Updates, backups, monitoring and regular reporting."]
+    ],
+    "faqs": [
+      ["How long does SEO take to show results?", "SEO is a long-term process. Technical fixes can help quickly, while content and authority improvements usually take months. We report progress honestly rather than promising overnight rankings."],
+      ["What is included in website maintenance?", "Updates, backups, broken link fixes, performance checks, security monitoring and content changes, depending on the plan you choose."],
+      ["Can you do local SEO for my Hyderabad business?", "Yes. We optimise your site for local searches and help you strengthen your presence in the areas you genuinely serve."]
+    ],
+    "cta": "Improve My Website",
+    "cta_href": "contact.html?service=seo-website-maintenance"
+  }
+]
